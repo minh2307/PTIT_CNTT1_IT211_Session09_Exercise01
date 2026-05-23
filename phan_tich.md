@@ -10,4 +10,4 @@
 3. **Thiếu khả năng quản lý vòng đời và định dạng log**
     - System.out.println() không hỗ trợ cấu hình để tự động xoay file log (Log Rotation) theo kích thước hoặc thời gian, dẫn đến việc ổ đĩa có thể bị đầy nếu log chạy liên tục.
     - Dữ liệu ghi ra không có cấu trúc (không phải JSON), không chứa MDC (Mapped Diagnostic Context - ví dụ: User ID, Request ID) để truy vết (trace) luồng xử lý xuyên suốt các dịch vụ trong hệ thống phân tán.
-    - Khi server khởi động lại, dữ liệu in ra console thường bị mất ngay lập tức nếu không được cấu hình đặc biệt bởi container, khiến việc debug các lỗi thời điểm trước đó trở nên bất khả thi.
+    - Khi server khởi động lại, dữ liệu in ra console thường bị mất ngay lập tức nếu không  được cấu hình đặc biệt bởi container, khiến việc debug các lỗi thời điểm trước đó trở nên bất khả thi.
